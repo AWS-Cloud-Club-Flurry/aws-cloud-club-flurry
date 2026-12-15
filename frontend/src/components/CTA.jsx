@@ -6,7 +6,7 @@ const CTA = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
 
   return (
-    <div className="relative z-[6] px-6 pb-24 pt-10">
+    <div id="cta" className="relative z-[6] px-6 pb-24 pt-10">
       <section
         className="relative rounded-[24px] overflow-hidden mx-auto mt-8 md:mt-0 shadow-[0_20px_60px_rgba(37,119,212,0.2)]"
         style={{
@@ -39,7 +39,7 @@ const CTA = () => {
               Ready to Build<br />the Future?
             </h2>
             <p className="text-[1.1rem] mb-10 leading-[1.6]" style={{ color: 'rgba(255,255,255,0.85)' }}>
-              Join AWS Cloud Club Flurry today and accelerate your cloud journey with hands-on experience.
+              Join AWS Student Builder Group Flurry today and accelerate your cloud journey with hands-on experience.
             </p>
             <div className="flex gap-4 flex-wrap justify-center md:justify-start max-[450px]:flex-col">
               <button
